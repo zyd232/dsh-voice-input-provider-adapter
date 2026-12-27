@@ -73,7 +73,7 @@ dsh plugin --profile desktop add dsh-voice-input-providers
 
 | DSH 版本区间 | 插件版本 | 说明 |
 |---|---|---|
-| `>=0.4.0-rc.1` | 0.1.0 – 0.1.2 | ✅ 已验证 |
+| `>=0.4.0-rc.1` | 0.1.0 – 0.1.3 | ✅ 已验证 |
 
 ## 许可证
 
