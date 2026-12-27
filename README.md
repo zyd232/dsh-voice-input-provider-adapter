@@ -65,7 +65,7 @@ Disable or remove the bundle in Plugins. Registered providers are disposed with 
 
 ## Screenshot
 
-![Voice input providers management page](https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-providers.jpg)
+![Voice input providers management page](https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-provider-adapter.jpg)
 
 ## Compatibility
 
