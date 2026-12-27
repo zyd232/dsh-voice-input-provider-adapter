@@ -1,7 +1,6 @@
 {
   "meta": {
     "title": "语音输入供应商",
-    "description": "为官方语音输入插件注入自定义语音识别服务（OpenAI 兼容 / DeepSeek / 自定义 JSON），出现在「识别服务」列表中，与官方供应商共存。",
-    "detail": "docs/DETAIL.zh.md"
+    "description": "为官方语音输入插件注入自定义语音识别服务（OpenAI 兼容 / DeepSeek / 自定义 JSON），出现在「识别服务」列表中，与官方供应商共存。"
   }
 }
