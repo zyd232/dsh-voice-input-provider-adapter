@@ -73,7 +73,7 @@ Each row pairs a DSH version range — the arms the `@deepseek-ai/dsh-*` peers a
 
 | DSH version range | Plugin version | Notes |
 |---|---|---|
-| `>=0.4.0-rc.1` | 0.1.0 – 0.1.1 | ✅ Verified |
+| `>=0.4.0-rc.1` | 0.1.0 – 0.1.2 | ✅ Verified |
 
 ## License
 
