@@ -65,7 +65,7 @@ dsh plugin --profile desktop add dsh-voice-input-provider-adapter
 
 ## 截图
 
-![语音输入供应商管理页](https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-provider-adapter.jpg)
+![语音输入供应商管理页](https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-provider-adapter.jpg?v=2)
 
 ## 兼容性
 
