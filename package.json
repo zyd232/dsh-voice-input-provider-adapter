@@ -1,6 +1,6 @@
 {
   "name": "dsh-voice-input-providers",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Inject custom speech recognition providers (OpenAI-compatible, DeepSeek, custom JSON) into the official voice input plugin's recognition service list.",
   "type": "module",
   "main": "lib/index.js",
