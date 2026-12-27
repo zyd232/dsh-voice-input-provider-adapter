@@ -27,8 +27,8 @@ name: publish
 #     authenticated and skips the exchange, and the registry answers 404.
 #
 # One-time setup for trusted publishing, after the package exists:
-#   npmjs.com -> package dsh-voice-input-providers -> Settings -> Trusted Publisher
-#   -> GitHub Actions: user zyd232, repository dsh-voice-input-providers,
+#   npmjs.com -> package dsh-voice-input-provider-adapter -> Settings -> Trusted Publisher
+#   -> GitHub Actions: user zyd232, repository dsh-voice-input-provider-adapter,
 #      workflow publish.yml, environment (empty)
 
 on:

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-voice-input-providers",
+  "name": "dsh-voice-input-provider-adapter",
   "version": "0.1.4",
   "description": "Inject custom speech recognition providers (OpenAI-compatible, DeepSeek, custom JSON) into the official voice input plugin's recognition service list.",
   "type": "module",
@@ -86,11 +86,11 @@
   "author": "zyd232",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zyd232/dsh-voice-input-providers.git"
+    "url": "git+https://github.com/zyd232/dsh-voice-input-provider-adapter.git"
   },
-  "homepage": "https://github.com/zyd232/dsh-voice-input-providers#readme",
+  "homepage": "https://github.com/zyd232/dsh-voice-input-provider-adapter#readme",
   "bugs": {
-    "url": "https://github.com/zyd232/dsh-voice-input-providers/issues"
+    "url": "https://github.com/zyd232/dsh-voice-input-provider-adapter/issues"
   },
   "keywords": [
     "dsh-plugin",

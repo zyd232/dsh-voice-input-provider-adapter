@@ -1,4 +1,4 @@
-# dsh-voice-input-providers bundle layer.
+# dsh-voice-input-provider-adapter bundle layer.
 #
 # Mounted automatically when the profile lists this package in
 # `dsh.profile.bundles`; the loader resolves `name` through the package's main
@@ -12,4 +12,4 @@
 # existing registration wins.
 - insert:
     - id: voice-input-providers
-      name: dsh-voice-input-providers
+      name: dsh-voice-input-provider-adapter

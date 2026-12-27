@@ -1,6 +1,6 @@
-# dsh-voice-input-providers
+# dsh-voice-input-provider-adapter
 
-[English](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README.md) | [中文](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README-zh.md)
+[English](https://github.com/zyd232/dsh-voice-input-provider-adapter/blob/main/README.md) | [中文](https://github.com/zyd232/dsh-voice-input-provider-adapter/blob/main/README-zh.md)
 
 **Inject your own speech recognition services into the official voice input plugin, and pick them from the recognition service list.**
 
@@ -45,10 +45,10 @@ Recordings are canonical 16 kHz mono PCM16 WAV, produced by the voice input UI.
 Requires DSH `>=0.4.0-rc.1` and Node `^22.19.0 || >=24.0.0`.
 
 ```powershell
-dsh plugin --profile desktop add dsh-voice-input-providers
+dsh plugin --profile desktop add dsh-voice-input-provider-adapter
 ```
 
-Or mount a local checkout (the convention used in this workspace): add it to the profile's `package.json` dependencies as `"dsh-voice-input-providers": "link:G:/LLM/Workspaces/dsh-plugins/dsh-voice-input-providers"`, list it in `dsh.profile.bundles`, and let the junction in `node_modules` point at the source directory. Install peers inside the package directory (`pnpm install`) so `@deepseek-ai/schemastery` resolves.
+Or mount a local checkout (the convention used in this workspace): add it to the profile's `package.json` dependencies as `"dsh-voice-input-provider-adapter": "link:G:/LLM/Workspaces/dsh-plugins/dsh-voice-input-providers"`, list it in `dsh.profile.bundles`, and let the junction in `node_modules` point at the source directory. Install peers inside the package directory (`pnpm install`) so `@deepseek-ai/schemastery` resolves.
 
 ## Configuration
 
@@ -65,7 +65,7 @@ Disable or remove the bundle in Plugins. Registered providers are disposed with 
 
 ## Screenshot
 
-![Voice input providers management page](https://raw.githubusercontent.com/zyd232/dsh-voice-input-providers/main/docs/screenshots/dsh-voice-input-providers.jpg)
+![Voice input providers management page](https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-providers.jpg)
 
 ## Compatibility
 

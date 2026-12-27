@@ -1,6 +1,6 @@
-# dsh-voice-input-providers
+# dsh-voice-input-provider-adapter
 
-[English](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README.md) | [中文](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README-zh.md)
+[English](https://github.com/zyd232/dsh-voice-input-provider-adapter/blob/main/README.md) | [中文](https://github.com/zyd232/dsh-voice-input-provider-adapter/blob/main/README-zh.md)
 
 **把自定义语音识别服务注入官方语音输入插件，在「识别服务」列表里直接选用。**
 
@@ -45,10 +45,10 @@ DSH 官方语音输入插件自带两个识别器：DeepSeek 云端识别（账�
 需要 DSH `>=0.4.0-rc.1` 与 Node `^22.19.0 || >=24.0.0`。
 
 ```powershell
-dsh plugin --profile desktop add dsh-voice-input-providers
+dsh plugin --profile desktop add dsh-voice-input-provider-adapter
 ```
 
-或挂载本地检出（本工作区的约定）：在 profile 的 `package.json` 依赖里加 `"dsh-voice-input-providers": "link:G:/LLM/Workspaces/dsh-plugins/dsh-voice-input-providers"`，列入 `dsh.profile.bundles`，并让 `node_modules` 下的 junction 指向源码目录；在包目录内 `pnpm install` 安装 peers，使 `@deepseek-ai/schemastery` 可解析。
+或挂载本地检出（本工作区的约定）：在 profile 的 `package.json` 依赖里加 `"dsh-voice-input-provider-adapter": "link:G:/LLM/Workspaces/dsh-plugins/dsh-voice-input-providers"`，列入 `dsh.profile.bundles`，并让 `node_modules` 下的 junction 指向源码目录；在包目录内 `pnpm install` 安装 peers，使 `@deepseek-ai/schemastery` 可解析。
 
 ## 配置
 
@@ -65,7 +65,7 @@ dsh plugin --profile desktop add dsh-voice-input-providers
 
 ## 截图
 
-![语音输入供应商管理页](https://raw.githubusercontent.com/zyd232/dsh-voice-input-providers/main/docs/screenshots/dsh-voice-input-providers.jpg)
+![语音输入供应商管理页](https://raw.githubusercontent.com/zyd232/dsh-voice-input-provider-adapter/main/docs/screenshots/dsh-voice-input-providers.jpg)
 
 ## 兼容性
 

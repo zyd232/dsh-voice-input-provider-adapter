@@ -1,5 +1,5 @@
 /**
- * dsh-voice-input-providers — smoke tests.
+ * dsh-voice-input-provider-adapter — smoke tests.
  *
  * The host half runs against a fake Cordis context (no real Host): activation
  * must register the three management routes, and saving a provider must turn
@@ -144,5 +144,5 @@ test('client half registers the bundle config slot', async () => {
   await client.apply(ctx)
   assert.equal(registrations.length, 1)
   assert.equal(registrations[0].options.name, 'plugins.bundle.config')
-  assert.equal(registrations[0].options.key, 'dsh-voice-input-providers')
+  assert.equal(registrations[0].options.key, 'dsh-voice-input-provider-adapter')
 })
