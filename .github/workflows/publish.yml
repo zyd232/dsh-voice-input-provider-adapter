@@ -187,5 +187,7 @@ jobs:
           fi
           git tag -f "v$version"
           git push origin "v$version" --force
+          # create fails when the release already exists (e.g. a manual first
+          # release); edit is the fallback, and --generate-notes is create-only.
           gh release create "v$version" --title "v$version" --generate-notes \
-            || gh release edit "v$version" --generate-notes
+            || gh release edit "v$version" --title "v$version" --notes "Release $version — see the README for usage and compatibility."
