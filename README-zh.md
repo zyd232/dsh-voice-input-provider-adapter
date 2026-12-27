@@ -67,6 +67,14 @@ dsh plugin --profile desktop add dsh-voice-input-providers
 
 ![语音输入供应商管理页](docs/screenshots/dsh-voice-input-providers.jpg)
 
+## 兼容性
+
+每行把一段 DSH 版本区间——`@deepseek-ai/dsh-*` peer 与 `engines.dsh` 携带的区间——与其中验证过的插件版本配对。最新线保持开放，未来不碰 `speechToText` 接口的 DSH 仍能加载——接口真变了插件会让位而不是弄坏你的会话。`dsh.verifiedWith` 记录最新的已验证构建。
+
+| DSH 版本区间 | 插件版本 | 说明 |
+|---|---|---|
+| `>=0.4.0-rc.1` | 0.1.0 | ✅ 已验证 |
+
 ## 许可证
 
 MIT © zyd232

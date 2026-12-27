@@ -67,6 +67,14 @@ Disable or remove the bundle in Plugins. Registered providers are disposed with 
 
 ![Voice input providers management page](docs/screenshots/dsh-voice-input-providers.jpg)
 
+## Compatibility
+
+Each row pairs a DSH version range — the arms the `@deepseek-ai/dsh-*` peers and `engines.dsh` carry — with the plugin releases verified inside it. The newest line stays open, so a future DSH release that doesn't touch the `speechToText` seams still loads; a changed seam makes the plugin step aside instead of breaking your session. `dsh.verifiedWith` records the newest verified build.
+
+| DSH version range | Plugin version | Notes |
+|---|---|---|
+| `>=0.4.0-rc.1` | 0.1.0 | ✅ Verified |
+
 ## License
 
 MIT © zyd232
