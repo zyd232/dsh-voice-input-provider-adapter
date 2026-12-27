@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice input providers",
+    "description": "Injects custom speech recognition providers (OpenAI-compatible, DeepSeek, custom JSON) into the official voice input plugin's recognition service list, coexisting with the official providers.",
+    "detail": "docs/DETAIL.md"
+  }
+}

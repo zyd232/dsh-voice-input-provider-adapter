@@ -1,0 +1,15 @@
+# dsh-voice-input-providers bundle layer.
+#
+# Mounted automatically when the profile lists this package in
+# `dsh.profile.bundles`; the loader resolves `name` through the package's main
+# entry (`lib/index.js`).
+#
+# The row id doubles as the provider id namespace and the client locale
+# namespace. Injected recognizers are registered as
+# `voice-input-providers:<id>`, so they never collide with the official
+# `deepseek-asr` / `sensevoice-local` rows or with other plugins'
+# registrations; a collision that still happens is caught per provider and the
+# existing registration wins.
+- insert:
+    - id: voice-input-providers
+      name: dsh-voice-input-providers
