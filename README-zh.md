@@ -1,6 +1,6 @@
 # dsh-voice-input-providers
 
-[English](README.md) | [中文](README-zh.md)
+[English](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README.md) | [中文](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README-zh.md)
 
 **把自定义语音识别服务注入官方语音输入插件，在「识别服务」列表里直接选用。**
 
@@ -65,7 +65,7 @@ dsh plugin --profile desktop add dsh-voice-input-providers
 
 ## 截图
 
-![语音输入供应商管理页](docs/screenshots/dsh-voice-input-providers.jpg)
+![语音输入供应商管理页](https://raw.githubusercontent.com/zyd232/dsh-voice-input-providers/main/docs/screenshots/dsh-voice-input-providers.jpg)
 
 ## 兼容性
 

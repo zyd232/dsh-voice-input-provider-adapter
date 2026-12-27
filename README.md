@@ -1,6 +1,6 @@
 # dsh-voice-input-providers
 
-[English](README.md) | [中文](README-zh.md)
+[English](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README.md) | [中文](https://github.com/zyd232/dsh-voice-input-providers/blob/main/README-zh.md)
 
 **Inject your own speech recognition services into the official voice input plugin, and pick them from the recognition service list.**
 
@@ -65,7 +65,7 @@ Disable or remove the bundle in Plugins. Registered providers are disposed with 
 
 ## Screenshot
 
-![Voice input providers management page](docs/screenshots/dsh-voice-input-providers.jpg)
+![Voice input providers management page](https://raw.githubusercontent.com/zyd232/dsh-voice-input-providers/main/docs/screenshots/dsh-voice-input-providers.jpg)
 
 ## Compatibility
 
