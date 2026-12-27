@@ -12,6 +12,16 @@ DSH's official voice input bundle ships two recognizers: DeepSeek cloud ASR (acc
 - **Client half** (`lib/client.js`) contributes the bundle's configuration page (Plugins → Voice input providers) to manage providers: add, edit, test, enable/disable, remove. Saving re-registers on the host; the voice input list updates live through its readiness stream, no reload needed.
 - Providers persist in `<profile>/voice-input-providers/providers.json` (revision-checked, atomic writes). API keys stay there and are never echoed to the browser.
 
+## Use
+
+1. Open **Plugins → Voice input providers** and click **Add provider**.
+2. Fill in the name, API base URL, API key, and model, then pick a format (see the table below).
+3. Click **Test** to send a one-second tone and confirm the endpoint answers.
+4. Click **Save** — the provider is registered on the host immediately.
+5. Open the voice input settings (**Plugins → Voice input**) and pick the provider from the 识别服务 list.
+
+Recordings are canonical 16 kHz mono PCM16 WAV. The provider list lives in `<profile>/voice-input-providers/providers.json`; API keys stay there and are never sent to the browser. A provider with no API key still works for endpoints that need no auth (for example a local server); a failed transcription reports its diagnostic in the voice input UI.
+
 ## Provider formats
 
 | Format | Request | Response | Covers |
