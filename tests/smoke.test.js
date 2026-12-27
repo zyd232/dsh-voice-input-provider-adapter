@@ -19,7 +19,7 @@ function fakeCtx() {
   const providers = new Map()
   const ctx = {
     logger: { warn() {}, debug() {} },
-    settings: { documentPath: join(tmpdir(), 'dsh-vip-smoke', 'cordis.patch.yml'), writable: true },
+    settings: { documentPath: join(tmpdir(), 'dsh-vip-smoke-' + Math.random().toString(36).slice(2, 10), 'cordis.patch.yml'), writable: true },
     speechToText: {
       register(provider) {
         providers.set(provider.info.id, provider)
