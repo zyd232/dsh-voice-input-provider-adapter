@@ -75,7 +75,7 @@ Each row pairs a DSH version range — the arms the `@deepseek-ai/dsh-*` peers a
 |---|---|---|
 | `>=0.4.0-rc.1` | 0.1.0 – 0.1.4 | ✅ Verified |
 
-_Last verified: DSH `0.4.0-rc.2` (previously `0.4.0-rc.1`)._
+_Last verified: DSH `0.4.0-rc.2`._
 
 ## License
 
