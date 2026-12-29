@@ -75,6 +75,8 @@ dsh plugin --profile desktop add dsh-voice-input-provider-adapter
 |---|---|---|
 | `>=0.4.0-rc.1` | 0.1.0 – 0.1.4 | ✅ 已验证 |
 
+_最后验证：DSH `0.4.0-rc.2`（此前为 `0.4.0-rc.1`）。_
+
 ## 许可证
 
 MIT © zyd232

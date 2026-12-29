@@ -37,11 +37,12 @@
         "@deepseek-ai/dsh-client-locale"
       ]
     },
-    "verifiedWith": "0.4.0-rc.1",
+    "verifiedWith": "0.4.0-rc.2",
     "compatibility": {
       "dsh": ">=0.4.0-rc.1",
       "dshReleases": {
-        "0.4.0-rc.1": "compatible"
+        "0.4.0-rc.1": "compatible",
+        "0.4.0-rc.2": "compatible"
       }
     }
   },
